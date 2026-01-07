@@ -4,7 +4,7 @@ const fetch = require("node-fetch");
 const app = express();
 app.use(express.json());
 
-const DISCORD_WEBHOOK = "YOUR_DISCORD_WEBHOOK_URL_HERE";
+const DISCORD_WEBHOOK = process.env.DISCORD_WEBHOOK;
 
 app.post("/", async (req, res) => {
   try {
